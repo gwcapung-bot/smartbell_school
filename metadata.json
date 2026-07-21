@@ -1,0 +1,6 @@
+{
+  "name": "SmartBell School",
+  "description": "Enterprise-grade Offline-First Automatic School Bell Control Panel & Architectural Simulation Platform.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
